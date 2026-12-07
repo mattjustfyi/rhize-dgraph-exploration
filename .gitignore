@@ -1,0 +1,22 @@
+# Dgraph data volume (p/, w/, zw/ dirs from docker-compose)
+data/
+
+# macOS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Env / secrets
+.env
+.env.*
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Go (if we write a dgo client later)
+/bin/
+*.test
+*.out
